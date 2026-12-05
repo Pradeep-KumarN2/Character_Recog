@@ -6,7 +6,7 @@ The datasets required for this project are hosted externally on Google Drive bec
 
 **[Click here to access the complete dataset on Google Drive](https://drive.google.com/drive/folders/1KAZxwYt4glMERapVVogsBgfKqibRP8KP?usp=sharing)**
 
-Download the required dataset files and extract them locally before running the notebooks.
+Download the required dataset files and save them locally before running the notebooks.
 
 ## Dataset Setup
 
