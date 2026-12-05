@@ -91,21 +91,22 @@ pip install -r requirements.txt
 
 ## Dataset
 
-The dataset is not included in this repository.
+The datasets required to reproduce the experiments in this repository are available through Google Drive.
 
-The notebook refers to the following data locations:
+**[Access the Character Recognition Datasets](https://drive.google.com/drive/folders/1KAZxwYt4glMERapVVogsBgfKqibRP8KP?usp=sharing)**
 
--   `processed/maithili_new_data/`
--   `processed/resized_images/`
--   `processed/sift_shaded_128/`
--   `processed/hog_shaded_128/`
+Download the dataset and organize the files locally according to the directory structure expected by the notebook.
 
-Obtain and organize the required dataset locally according to the paths
-expected by the notebook before running the experiments. See
-`data/README.md` for the dataset note.
+The notebook uses the following data locations:
 
-Only use or redistribute datasets in accordance with their applicable
-license and usage terms.
+- `processed/maithili_new_data/`
+- `processed/resized_images/`
+- `processed/sift_shaded_128/`
+- `processed/hog_shaded_128/`
+
+Please ensure that the downloaded files are placed in their corresponding directories before running the experiments.
+
+**Note:** The datasets are hosted externally on Google Drive to avoid storing large dataset files directly in this GitHub repository. Please follow the applicable dataset licensing and usage terms.
 
 ## Running the Notebook
 
